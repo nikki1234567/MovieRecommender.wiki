@@ -47,7 +47,13 @@ Users can view their history of recommended movies, allowing them to revisit pas
 8. Weekly Email Recommendations
 Users who have opted in during registration receive a weekly email with personalized movie recommendations, enhancing engagement with the system.
 
-9. Improved Test Cases
+9. Top 10 Movie Recommendations
+Based on user's given feedback (likes/dislikes), we can get top 10 movie recommendations.
+
+![image](https://github.com/user-attachments/assets/b9fdbff1-fc3f-4b77-bda3-79c3563a552c)
+
+
+10. Improved Test Cases
 Comprehensive backend and frontend tests now cover new functionalities, including search, feedback collection, duplicate management, and email recommendations.
 
 https://github.com/nikki1234567/MovieRecommender/tree/master/test
